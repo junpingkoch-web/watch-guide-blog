@@ -1,6 +1,7 @@
 ---
 title: "Watch Tax Refunds Across 5 European Countries: Switzerland vs. Germany vs. France vs. Italy vs. UK"
 date: 2026-07-27T11:00:00+02:00
+lastmod: 2026-12-20T15:30:00+01:00
 draft: false
 noAds: true
 description: "A side-by-side look at watch tax-refund rules in Switzerland, Germany, France, Italy, and the UK — especially the UK, where many buyers are still planning around a decade-old assumption that no longer holds."
@@ -49,3 +50,7 @@ Switzerland and the UK are both outside the Schengen Area, and each needs to be 
 Taken together — rate, threshold, whether a refund is possible, and how smooth the process is — Italy has the highest rate but mature refund infrastructure and a moderate threshold, so the effective refund percentage usually isn't bad; Switzerland has the lowest rate but a higher threshold and an independent system; the UK's rate isn't low, and a refund is largely off the table — if you're still counting on getting money back in London when planning your trip, it's worth redoing the math.
 
 If your itinerary has some flexibility, you can use the [Europe Travel Watch Duty-Free Calculator](https://junpingkoch-web.github.io/Europe-Travel-Watch-Duty-Free-Calculator/) beforehand to get a rough estimate of the actual final price in each country, then combine that with the store's quote on the day to make your decision — that's far more reliable than simply remembering "which country has the lowest tax rate," especially somewhere like the UK, where the rate looks normal but a refund isn't actually available.
+
+---
+
+**Revision note (2026-12-20):** Re-checked all five countries' standard VAT rates and the UK Retail Export Scheme status — all remain unchanged (including the rejected November 29 Swiss VAT referendum: 55.20% No / 44.80% Yes, keeping Switzerland at **8.1%**, per [admin.ch](https://www.admin.ch/)).

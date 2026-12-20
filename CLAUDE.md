@@ -143,5 +143,8 @@
   轮询 GitHub Actions run 状态直到 `completed`/`success` → `curl` 线上 URL 确认内容真的更新了」
   这一整套流程，不要只跑到某一步就下结论说"做完了"
 
+- **不要把 `.logo` / `.logo-switches` 改回 PaperMod 默认的固定 `line-height` 与 `min-height: stretch`**（2026-12-20 修复）：英文版标题 `Timepieces & Stars: Swiss Life Notes` 较长，固定 `font-size: 48px` 会导致 `Zh` 切换键和暗黑模式按钮直接压在 `#menu`（`ABOUT` / `WATCH VALUATOR`）上方重叠。`assets/css/extended/custom.css` 中须保留 `.logo { flex: 1 1 100%; justify-content: space-between; }`、`.logo a { font-size: clamp(24px, 3vw, 36px); line-height: 1.2; }` 与 `.logo-switches { min-height: auto; }`。
+- **不要移除 Cookie 横幅按钮容器的换行样式**（2026-12-20 修复）：`layouts/_partials/extend_head.html` 中三语按钮外层必须保留 `flex-wrap:wrap;max-width:100%`（不能只写 `flex-shrink:0`），否则 `390px` 手机端 `#cc-accept` 会向右溢出被截断。
+
 ## 持续维护
 每次你需要重复纠正 Claude 同一件事三次以上，就把结论补进这个文件对应章节。

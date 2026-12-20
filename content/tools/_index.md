@@ -36,11 +36,18 @@ draft: false
   <span class="tool-card-cta">打开定制器 →</span>
 </a>
 
-<a class="tool-card tool-card--wide" href="https://junpingkoch-web.github.io/swiss-city-guide/">
+<a class="tool-card" href="https://junpingkoch-web.github.io/swiss-city-guide/">
   <span class="tool-card-badge">外部站点</span>
   <div class="tool-card-title"><span class="tool-card-icon">🏙️</span>瑞士城市旅行指南</div>
-  <div class="tool-card-desc">覆盖瑞士全部 26 个州的城市旅行指南，从热门大城市到小众州府都有介绍。支持中文 / English / Deutsch。</div>
+  <div class="tool-card-desc">覆盖瑞士 6 座代表城市（苏黎世、日内瓦、巴塞尔、伯尔尼、琉森、卢加诺），按同行人与风格定制行程、天气穿搭与互动地图。支持中文 / English / Deutsch。</div>
   <span class="tool-card-cta">打开指南 →</span>
+</a>
+
+<a class="tool-card" href="https://junpingkoch-web.github.io/">
+  <span class="tool-card-badge">作品集主页</span>
+  <div class="tool-card-title"><span class="tool-card-icon">🧰</span>全部 14 款免费小工具合集</div>
+  <div class="tool-card-desc">直达主站浏览完整工具清单，包含个人财务规划表（Personal Finance Planner）、AI 三语简历生成器、跨时区会议规划器、倒计时工作室及 AI &amp; Tech Sales 转型主页。</div>
+  <span class="tool-card-cta">访问主站 →</span>
 </a>
 
 </div>

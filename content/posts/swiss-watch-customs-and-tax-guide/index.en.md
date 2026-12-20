@@ -1,7 +1,7 @@
 ---
 title: "Buying a Watch in Zurich or Geneva: 5 Customs & Tax Details to Know"
 date: 2026-07-24T17:00:00+02:00
-lastmod: 2026-09-20T20:00:00+02:00
+lastmod: 2026-12-20T15:30:00+01:00
 draft: false
 description: "Assume buying a watch in Switzerland is automatically the cheapest option? Customs can quietly eat that saving back up. First-hand retail experience on the refund traps and cross-border pitfalls that catch people out most."
 categories: ["Europe Shopping & Duty-Free Guides"]
@@ -67,3 +67,7 @@ If you're also watch-hunting on a Swiss local secondhand platform (like Ricardo)
 Buying a fine watch should be an enjoyable experience — don't let anxiety at customs ruin it. When planning a purchase, a useful rough formula is "sticker price at source − actual refund received + destination import tax." If that total doesn't end up much cheaper than buying at your local boutique, building a purchase record locally — with full warranty and after-sales support — is just as worth considering.
 
 This article is for travel and shopping reference only and does not constitute customs or tax advice. Specific rates and declaration rules should be verified against the latest official regulations from Swiss customs and your destination country's customs authority.
+
+---
+
+**Revision note (2026-12-20):** In the November 29, 2026 national referendum, Swiss voters rejected the proposed VAT increase (55.20% No / 44.80% Yes, per [admin.ch](https://www.admin.ch/) / [ch.ch](https://www.ch.ch/)). Switzerland's standard VAT rate therefore stays **8.1%** rather than rising to 8.5%. See the [2026 Year-End Watch Market & Swiss VAT Update](https://junpingkoch-web.github.io/watch-guide-blog/en/posts/2026-year-end-watch-market-and-swiss-vat-update/) for full context.

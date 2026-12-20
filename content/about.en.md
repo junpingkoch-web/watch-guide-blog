@@ -10,6 +10,8 @@ This blog collects the practical, hands-on knowledge built up during and after t
 
 If you have a question about a specific article, or want to discuss a particular watch, feel free to reach out via the [contact page](https://junpingkoch-web.github.io/watch-guide-blog/contact/) (it also has an English section further down).
 
+I am also applying this consultative retail background and AI-assisted product building to my transition into **AI & Tech Sales** — explore selected proof-of-work projects and all 14 free browser tools on the [AI & Tech Sales page](https://junpingkoch-web.github.io/tech-sales.html) and [portfolio hub](https://junpingkoch-web.github.io/).
+
 Most of this blog is written in Chinese; a handful of guides with strong English-language search demand are also available in English.
 
 ---

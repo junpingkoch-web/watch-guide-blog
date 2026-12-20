@@ -32,3 +32,5 @@ slug: "rolex-omega-secondhand-market-h1-2026-review"
 ## 写在最后
 
 行情回顾这类内容最大的风险，是把某个时间点的印象当成一成不变的规律。二手表市场变化速度不慢，这里梳理的几个趋势是上半年比较明显的方向，不代表未来一定延续，具体决策前，请以你查到的实时数据为准。
+
+**后续更新：** 2026 年底最新公开事实（瑞士 11 月 29 日 VAT 公投否决涨税、ECB 12 月汇率与二手参考区间）见 [2026 年底瑞士腕表购表与二手行情观察](https://junpingkoch-web.github.io/watch-guide-blog/posts/2026-year-end-watch-market-and-swiss-vat-update/)。

@@ -10,6 +10,8 @@ draft: false
 
 如果你对某篇文章的内容有疑问，或者想交流具体的表款，欢迎通过[联系方式](https://junpingkoch-web.github.io/watch-guide-blog/contact/)页面联系我。
 
+目前我也在将这套顾问式沟通与 AI 辅助产品开发经验应用于 **AI & Tech Sales** 转型，更多背景与 14 款免费浏览器小工具见 [AI & Tech Sales 转型主页](https://junpingkoch-web.github.io/tech-sales.html) 与 [个人网站首页](https://junpingkoch-web.github.io/)。
+
 ---
 
 扫码直达博客与全部独立小工具（点击图片可查看大图 / 下载打印版）：
