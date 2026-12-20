@@ -75,16 +75,57 @@ h1, h2, h3, h4, h5, h6,
 
 /* ---------- Header / nav ---------- */
 
+.header-nav {
+    padding: 12px var(--gap);
+    row-gap: 8px;
+    line-height: 1.4;
+    align-items: center;
+}
+
+.logo {
+    flex: 1 1 100%;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    min-height: auto;
+    flex-wrap: wrap;
+}
+
 .logo a {
-    font-size: 48px;
+    font-size: clamp(24px, 3vw, 36px);
+    line-height: 1.2;
     font-weight: 700;
     color: var(--primary);
     letter-spacing: 0.01em;
 }
 
+.logo-switches {
+    min-height: auto;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 0.45rem;
+}
+
+.logo-switches > *,
+.lang-menu * {
+    min-height: auto;
+}
+
+.lang-menu {
+    display: inline-flex;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.lang-menu a {
+    padding: 2px 6px;
+}
+
 @media (max-width: 600px) {
     .logo a {
-        font-size: 32px;
+        font-size: 24px;
     }
 }
 
@@ -157,6 +198,13 @@ h1, h2, h3, h4, h5, h6,
 
 .menu {
     overflow: visible;
+    width: 100%;
+    flex-wrap: wrap;
+    row-gap: 6px;
+    padding-top: 4px;
+    margin: 0;
+    padding-left: 0;
+    line-height: 1.5;
 }
 
 .menu li.menu-item-has-children {
