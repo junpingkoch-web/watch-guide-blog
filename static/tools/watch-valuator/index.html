@@ -1128,8 +1128,13 @@
     }}
   ];
 
-  var LAST_UPDATED = "2026-10-12";
+  var LAST_UPDATED = "2026-12-20";
 
+  // Monthly review (2026-12-20): checked Q4 2026 (Oct-Dec) retail pricing
+  // across Rolex, Omega, Patek Philippe, Audemars Piguet, and Cartier — no
+  // blanket brand-wide price hikes enacted during Q4 (next major cycle
+  // expected Jan 1, 2027). Base USD reference prices kept unchanged; FX
+  // refreshed below to ECB Dec 18, 2026 reference cross-rates.
   // Monthly review (2026-10-01): user-approved Rolex retail correction —
   // WatchCharts 2026 retail for the matching refs is above the stored base
   // prices: Submariner Date 126610LN $11,350 (was 10,050), Sea-Dweller
@@ -1163,10 +1168,11 @@
   var COND_FACTORS = { likenew: 1.00, excellent: 0.93, good: 0.83, fair: 0.68, poor: 0.48 };
   var PAPERS_FACTORS = { full: 1.00, partial: 0.94, none: 0.87 };
   var MATERIAL_FACTORS = { steel: 1.00, twotone: 1.35, gold: 2.80 };
-  // Spot rates refreshed 2026-10-12 (EUR/USD ~1.120, USD/CHF ~0.829,
-  // USD/CNY ~6.69, Oct 9-12 quotes; previous 2026-10-01 set was
-  // EUR 0.884 / CHF 0.836 / CNY 6.71).
-  var CURRENCY_RATE = { USD: 1, EUR: 0.893, CHF: 0.829, CNY: 6.69 };
+  // Spot rates refreshed 2026-12-20 from ECB Dec 18, 2026 reference rates
+  // (1 EUR = 1.0704 USD, 0.9293 CHF, 7.1757 CNY -> USD/EUR 0.934,
+  // USD/CHF 0.868, USD/CNY 6.70; previous 2026-10-12 set was
+  // EUR 0.893 / CHF 0.829 / CNY 6.69).
+  var CURRENCY_RATE = { USD: 1, EUR: 0.934, CHF: 0.868, CNY: 6.70 };
 
   var I18N = {
     zh: {
