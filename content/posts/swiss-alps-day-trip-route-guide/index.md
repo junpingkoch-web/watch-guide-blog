@@ -7,6 +7,10 @@ description = "已经看过布里恩茨湖游船与吉斯巴赫瀑布攻略？�
 categories = ["瑞士本地生活"]
 tags = ["瑞士旅行", "阿尔卑斯", "布里恩茨湖", "图恩", "行程规划"]
 slug = "swiss-alps-day-trip-route-guide"
+robotsNoIndex = true
+
+[sitemap]
+disable = true
 +++
 
 如果你已经读过我上一篇[《瑞士阿尔卑斯一日游完美规划：以卢塞恩到吉斯巴赫瀑布为例》](https://junpingkoch-web.github.io/watch-guide-blog/posts/alpine-day-trip-planning-brienz-giessbach/)，应该已经把布里恩茨湖游船、吉斯巴赫瀑布缆车这段核心路线的换乘细节摸得很清楚了。这篇不再重复讲那一段——想直接跳到今天的主题，我们来聊聊：**从吉斯巴赫瀑布下山之后，这一天剩下的下午还能再去哪？**

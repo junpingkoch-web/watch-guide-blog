@@ -7,6 +7,9 @@ description: "中国生肖论「年」，西方星座论「月」，表面看是
 categories: ["中西文化观察"]
 tags: ["生肖", "星座", "中西文化", "历法"]
 slug: "zodiac-vs-zodiac-sky-record-systems"
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 
 柜台上常有这样的时刻：一位中国客人报出生年，脱口而出"我属虎的"；隔壁一位瑞士客人聊起生日，随口一句"我是天蝎座"。两句话看似风马牛不相及，但拆开看，它们其实是同一件事的两种做法——**用天体的周期性运动，给时间钉上刻度。**

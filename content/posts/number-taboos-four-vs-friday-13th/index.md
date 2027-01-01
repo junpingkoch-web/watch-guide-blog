@@ -7,6 +7,9 @@ description: "中国忌讳数字4，西方忌讳13和黑色星期五——这两
 categories: ["中西文化观察"]
 tags: ["数字忌讳", "中西文化", "瑞士零售", "腕表行业"]
 slug: "number-taboos-four-vs-friday-13th"
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 
 数字忌讳这件事，说是"迷信"，但只要在零售行业待过就知道，它真实到会影响商品编号、定价策略，甚至门店的日常运营安排——不管你信不信，客人信。

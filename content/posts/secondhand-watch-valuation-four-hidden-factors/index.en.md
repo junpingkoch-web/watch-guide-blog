@@ -41,7 +41,7 @@ Secondhand watch prices aren't a static figure — they're a range that shifts i
 
 ## Closing Thoughts
 
-The real value of a secondhand watch is the combined result of "base reference price + accessory completeness + condition + year-based rarity + current market dynamics" — simply checking the retail price falls well short. The [Secondhand Watch Valuator](https://junpingkoch-web.github.io/watch-guide-blog/tools/watch-valuator/) can take your brand, model, and accessory condition and return a reference price range based on that market-dynamics logic — whether you're about to list the watch on a local secondhand platform or meet a buyer in person, that reference gives your negotiating position a firmer footing.
+The real value of a secondhand watch is the combined result of "base reference price + accessory completeness + condition + year-based rarity + current market dynamics" — simply checking the retail price falls well short. The [Secondhand Watch Valuator](https://junpingkoch-web.github.io/Secondhand-Watch-Valuator/) can take your brand, model, and accessory condition and return a reference price range based on that market-dynamics logic — whether you're about to list the watch on a local secondhand platform or meet a buyer in person, that reference gives your negotiating position a firmer footing.
 
 This article is based on general evaluation logic for secondhand watch trading and does not constitute a price prediction or investment advice for any specific brand or reference. Actual transaction prices are shaped by market supply and demand, regional differences, and trading channel, among other factors — verify through a professional trading platform or recent transaction records.
 

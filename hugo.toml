@@ -100,7 +100,7 @@ defaultContentLanguageInSubdir = false
       identifier = 'tools-valuator'
       parent = 'tools'
       name = '二手表估值器'
-      url = '/tools/watch-valuator/'
+      url = 'https://junpingkoch-web.github.io/Secondhand-Watch-Valuator/'
       weight = 2
 
     [[languages.zh.menu.main]]

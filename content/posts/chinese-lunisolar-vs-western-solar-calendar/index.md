@@ -7,6 +7,9 @@ description: "为什么中国农历新年每年日期都在变，而西方人的
 categories: ["中西文化观察"]
 tags: ["生肖", "星座", "历法", "农历", "中西文化"]
 slug: "chinese-lunisolar-vs-western-solar-calendar"
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 
 每年都会遇到瑞士朋友问一句："你们的新年怎么又不是同一天？"这个问题背后，其实是中西方两套历法系统的根本差异——不理解这一点，就很难说清楚生肖和星座为什么一个论年、一个论月。

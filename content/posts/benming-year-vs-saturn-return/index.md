@@ -7,6 +7,9 @@ description: "中国人本命年要穿红辟邪，西方占星里也有让人紧
 categories: ["中西文化观察"]
 tags: ["本命年", "星座", "土星回归", "中西文化"]
 slug: "benming-year-vs-saturn-return"
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 
 有位瑞士老客人聊起自己快满三十岁时说，占星圈里都在讨论他要经历"Saturn Return"了，语气里带着点紧张。这个说法让我想起国内熟悉的另一件事——本命年要穿红辟邪。两件事表面毫无关系，内核却出奇地相似。

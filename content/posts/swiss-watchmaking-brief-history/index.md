@@ -12,6 +12,9 @@ cover:
   alt: "机械机芯微距特写，齿轮与红宝石轴承清晰可见"
   caption: "Photo by [Piotr Janus](https://unsplash.com/@piotr_janus) on [Unsplash](https://unsplash.com/photos/HmIwomthlWw)"
   relative: true
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 
 很多客人在柜台前纠结的，其实不只是一块表的功能和外观，还有"这个牌子到底有什么底气"。这份底气，多半要从瑞士制表业的几次转折说起。

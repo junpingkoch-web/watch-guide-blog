@@ -7,6 +7,10 @@ description = "一线表商视角揭秘：瑞士本地线上平台（Ricardo）�
 categories = ["二手表行情观察"]
 tags = ["二手表估值", "名表鉴定", "Ricardo实战", "劳力士", "随机分组工具"]
 slug = "swiss-preowned-watch-authenticity-guide"
+robotsNoIndex = true
+
+[sitemap]
+disable = true
 +++
 
 瑞士作为全球制表业的圣殿，不仅新表专柜林立，本地的二手名表（Certified Pre-Owned）交易与民间中古市场同样极其活跃。从苏黎世的典当拍卖行，到瑞士本地人最常用的线上交易平台 **Ricardo**，每天都有成百上千枚二手劳力士（Rolex）、欧米茄（Omega）、帝舵（Tudor）在流转。
@@ -53,4 +57,4 @@ slug = "swiss-preowned-watch-authenticity-guide"
 
 ---
 
-*想要测算你手中腕表的当前市场残值区间？欢迎使用我们的 [二手表估值器](https://junpingkoch-web.github.io/watch-guide-blog/tools/watch-valuator/)，更多行业干货尽在 [瑞士腕表笔记](https://junpingkoch-web.github.io/watch-guide-blog/)。*
+*想要测算你手中腕表的当前市场残值区间？欢迎使用我们的 [二手表估值器](https://junpingkoch-web.github.io/Secondhand-Watch-Valuator/)，更多行业干货尽在 [瑞士腕表笔记](https://junpingkoch-web.github.io/watch-guide-blog/)。*

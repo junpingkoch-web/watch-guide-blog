@@ -7,6 +7,9 @@ description: "在瑞士柜台待久了会发现一个规律：中外客人破冰
 categories: ["中西文化观察"]
 tags: ["生肖", "星座", "瑞士零售", "跨文化沟通"]
 slug: "counter-chitchat-zodiac-vs-star-sign"
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 
 柜台工作有个好处，就是每天都能近距离观察不同文化背景客人的聊天习惯。挑手表本身需要一点等待时间——量表带、核对型号、走流程——这段空档往往是最真实的闲聊时间，也是这篇观察的由来。
