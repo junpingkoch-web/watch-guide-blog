@@ -44,7 +44,7 @@ slug: "2026-year-end-watch-market-and-swiss-vat-update"
 | Grand Seiko Snowflake | SBGA211 | ~3,820 | 约较公价折让三成左右，适合自戴玩家 |
 | F.P. Journe Chronomètre Bleu | CB (Tantalum) | ~149,765 | 独立制表稀缺标杆，拍卖与车商挂牌区间仍居高位 |
 
-> **说明**：表内数字为公开聚合平台的区间估算，实际价格会因年份、成色、是否全套原盒原证以及地域税差产生明显差异。如需查看 26 款热门型号从 2024 年至今的完整曲线，可打开 [热门表款价格走势查询](https://junpingkoch-web.github.io/watch-price-tracker/)；如果想按表龄、成色和附件粗估手里表款的保值率，可使用站内嵌入的 [二手手表估值器](https://junpingkoch-web.github.io/watch-guide-blog/tools/watch-valuator/)。
+> **说明**：表内数字为公开聚合平台的区间估算，实际价格会因年份、成色、是否全套原盒原证以及地域税差产生明显差异。如需查看 26 款热门型号从 2024 年至今的完整曲线，可打开 [热门表款价格走势查询](https://junpingkoch-web.github.io/watch-price-tracker/)；如果想按表龄、成色和附件粗估手里表款的保值率，可使用站内嵌入的 [二手手表估值器](https://junpingkoch-web.github.io/Secondhand-Watch-Valuator/)。
 
 ## 三、2027 年 1 月 1 日调价窗口前的 4 项核对清单
 

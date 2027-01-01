@@ -7,6 +7,9 @@ description: "在苏黎世或日内瓦买完表，退税只是第一步。回国
 categories: ["欧洲购表与免税攻略"]
 tags: ["瑞士", "苏黎世", "日内瓦", "关税", "海关申报"]
 slug: "zurich-geneva-watch-customs-guide"
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 
 在苏黎世或日内瓦的精品店里买完一块表，很多人以为流程到"办完退税"就结束了——其实真正决定这块表最终成本的，往往是回国那一关。瑞士本地的购买和退税流程相对成熟，但离境之后如何申报、要不要缴税，是另一套完全独立的规则，而且经常被忽略。

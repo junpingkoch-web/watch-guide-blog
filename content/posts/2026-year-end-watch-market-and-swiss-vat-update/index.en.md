@@ -44,7 +44,7 @@ The table below compiles late-2026 **public secondary-market estimates** (WatchC
 | Grand Seiko Snowflake | SBGA211 | ~3,820 | ~30–35% below retail; strong wearer value |
 | F.P. Journe Chronomètre Bleu | CB (Tantalum) | ~149,765 | Scarce independent icon; auction/dealer levels stay elevated |
 
-> **Note:** Secondary estimates fluctuate with year, condition, box & papers, and regional tax differences. View full 2024–2026 trend lines for 26 references in [Watch Price Trends](https://junpingkoch-web.github.io/watch-price-tracker/), or run a quick heuristic retention check in the [Secondhand Watch Valuator](https://junpingkoch-web.github.io/watch-guide-blog/tools/watch-valuator/).
+> **Note:** Secondary estimates fluctuate with year, condition, box & papers, and regional tax differences. View full 2024–2026 trend lines for 26 references in [Watch Price Trends](https://junpingkoch-web.github.io/watch-price-tracker/), or run a quick heuristic retention check in the [Secondhand Watch Valuator](https://junpingkoch-web.github.io/Secondhand-Watch-Valuator/).
 
 ## 3. Ahead of January 1, 2027: A 4-Point Buyer Checklist
 

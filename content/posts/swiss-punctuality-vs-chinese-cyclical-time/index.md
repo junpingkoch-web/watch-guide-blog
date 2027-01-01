@@ -7,6 +7,9 @@ description: "瑞士以火车精准到秒闻名，这种「线性精确计时」
 categories: ["中西文化观察"]
 tags: ["瑞士文化", "时间观念", "计时", "中西文化"]
 slug: "swiss-punctuality-vs-chinese-cyclical-time"
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 
 写一个以腕表为主题的博客，很难不聊到"时间"这个更大的话题。瑞士人对准点近乎苛刻的执着，和中国传统文化里"年复一年"的循环时间观，其实是两种完全不同的时间哲学。

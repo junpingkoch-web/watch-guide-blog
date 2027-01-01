@@ -7,6 +7,9 @@ description: "圣诞节是瑞士人一年里最重要的家庭团聚时刻，春
 categories: ["中西文化观察"]
 tags: ["圣诞节", "春节", "瑞士生活", "中西文化"]
 slug: "christmas-vs-chinese-new-year-in-switzerland"
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 
 生活在瑞士，每年冬天都会经历一次有意思的文化叠加：先过一个隆重的圣诞节，紧接着一两个月内，又要在心里（有时也在行动上）过一个春节。两个节日份量相当，气氛却很不一样。

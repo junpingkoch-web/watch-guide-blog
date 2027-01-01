@@ -7,6 +7,9 @@ description: "在瑞士生活久了会发现，直接问别人几岁在这里相
 categories: ["中西文化观察"]
 tags: ["社交礼仪", "生肖", "星座", "中西文化"]
 slug: "asking-age-zodiac-vs-star-sign-icebreaker"
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 
 刚到瑞士生活的头几年，最不适应的社交礼仪之一就是：**直接问别人的年龄，在这里是相当失礼的行为**，尤其是对女性。这和国内的习惯差异很大——在中国，问年龄、报属相几乎是再自然不过的破冰话题。

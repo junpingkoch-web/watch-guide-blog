@@ -7,6 +7,9 @@ description: "同一块表，在瑞士、德国、法国买，退税后到手价
 categories: ["欧洲购表与免税攻略"]
 tags: ["退税", "瑞士", "德国", "法国", "增值税"]
 slug: "switzerland-germany-france-tax-refund-compare"
+robotsNoIndex: true
+sitemap:
+  disable: true
 ---
 
 同一款表，在欧洲不同国家买，退税后的到手价可能差出好几个百分点——这不是玄学，而是三个国家的增值税率、退税门槛、退税公司抽成完全不同。如果你的行程刚好会经过瑞士、德国、法国里的两个甚至三个，提前搞清楚这几点差异，比临时抱佛脚划算得多。
